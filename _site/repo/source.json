@@ -63,6 +63,16 @@
       },
       "versions": [
         {
+          "absoluteVersion": "1.27.27+216",
+          "version": "1.27.27",
+          "date": "2026-12-14T01:17:22Z",
+          "size": 17678586,
+          "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.27%2B216/mhabit-unsigned.ipa",
+          "buildVersion": "216",
+          "sha256": "77ce7ea4729daa3a3647bb07f876fbc26a0f0b5c4a6819cd8352ace463f75bd3",
+          "localizedDescription": "# v1.27.27+216\n\n# Released: v1.27.27+216\r\n\r\n## \u2728 Features\r\n\r\n- Choose whether each habit locks its score at 100 or continues scoring after\r\n  reaching 100. **Keep** locks the score by default. **Continue** lets missed\r\n  days lower the score and later check-ins raise it again. Backups and WebDAV\r\n  sync preserve this setting (#734, #736).\r\n\r\n## \ud83d\udc1b Fixes\r\n\r\n- Keep chart scores within the 0\u2013100 range (#733, #736).\r\n\r\n## \ud83c\udf10 Localization\r\n\r\n- Update Welsh translation, thanks to Jon Stevenson's contribution on Weblate.\r\n  Welsh is now available in the app, and the iOS widget translation is complete\r\n  (#726, #730).\r\n- Update Esperanto translation, thanks to Jon Stevenson's contribution on\r\n  Weblate. This includes updates to the app and iOS widget (#726, #730).\r\n- Update Spanish translation, thanks to Jon Stevenson's contribution on\r\n  Weblate. This includes updates to the app and iOS widget (#730).\r\n\r\n## \ud83d\udcdd Documentation\r\n\r\n- Document how to rebuild the font cache if the Flatpak app starts without\r\n  opening a window (#728).\r\n  [Installation guide](https://github.com/FriesI23/mhabit/wiki/Installation#flatpak-starts-but-no-window-appears)\r\n\r\n[Full Changelog](https://github.com/FriesI23/mhabit/compare/v1.27.25+214...v1.27.27+216)\r\n"
+        },
+        {
           "absoluteVersion": "1.27.25+214",
           "version": "1.27.25",
           "date": "2026-11-25T03:51:24Z",
@@ -507,11 +517,11 @@
         "privacy": []
       },
       "appID": "io.github.friesi23.mhabit",
-      "version": "1.27.25",
-      "size": 17659609,
-      "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.25%2B214/mhabit-unsigned.ipa",
-      "versionDate": "2026-11-25T03:51:24Z",
-      "versionDescription": "# v1.27.25+214\n\n# Released: v1.27.25+214\r\n\r\nThis release is intended for F-Droid only.\r\n\r\n## \ud83d\udc1b Fixes\r\n\r\n- Pin the Android NDK to r28c (`28.2.13676358`) so APK rebuilds can use the\r\n  same compiler as the release build (#725). See the [Android build instructions](https://github.com/FriesI23/mhabit/blob/v1.27.25%2B214/docs/wiki/Dev%EA%9E%89-Build-From-Source.md#building-for-android).\r\n\r\n## \ud83c\udf10 Localization\r\n\r\n- Complete the Welsh app translation and update Esperanto. Thanks to Jon\r\n  Stevenson for both contributions on Weblate (#721).\r\n\r\n[Full Changelog](https://github.com/FriesI23/mhabit/compare/v1.27.24+213...v1.27.25+214)\r\n",
+      "version": "1.27.27",
+      "size": 17678586,
+      "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.27%2B216/mhabit-unsigned.ipa",
+      "versionDate": "2026-12-14T01:17:22Z",
+      "versionDescription": "# v1.27.27+216\n\n# Released: v1.27.27+216\r\n\r\n## \u2728 Features\r\n\r\n- Choose whether each habit locks its score at 100 or continues scoring after\r\n  reaching 100. **Keep** locks the score by default. **Continue** lets missed\r\n  days lower the score and later check-ins raise it again. Backups and WebDAV\r\n  sync preserve this setting (#734, #736).\r\n\r\n## \ud83d\udc1b Fixes\r\n\r\n- Keep chart scores within the 0\u2013100 range (#733, #736).\r\n\r\n## \ud83c\udf10 Localization\r\n\r\n- Update Welsh translation, thanks to Jon Stevenson's contribution on Weblate.\r\n  Welsh is now available in the app, and the iOS widget translation is complete\r\n  (#726, #730).\r\n- Update Esperanto translation, thanks to Jon Stevenson's contribution on\r\n  Weblate. This includes updates to the app and iOS widget (#726, #730).\r\n- Update Spanish translation, thanks to Jon Stevenson's contribution on\r\n  Weblate. This includes updates to the app and iOS widget (#730).\r\n\r\n## \ud83d\udcdd Documentation\r\n\r\n- Document how to rebuild the font cache if the Flatpak app starts without\r\n  opening a window (#728).\r\n  [Installation guide](https://github.com/FriesI23/mhabit/wiki/Installation#flatpak-starts-but-no-window-appears)\r\n\r\n[Full Changelog](https://github.com/FriesI23/mhabit/compare/v1.27.25+214...v1.27.27+216)\r\n",
       "beta": false
     }
   ],
