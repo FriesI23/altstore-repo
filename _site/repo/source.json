@@ -63,6 +63,16 @@
       },
       "versions": [
         {
+          "absoluteVersion": "1.27.30+219",
+          "version": "1.27.30",
+          "date": "2026-12-23T00:27:00Z",
+          "size": 17682136,
+          "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.30%2B219/mhabit-unsigned.ipa",
+          "buildVersion": "219",
+          "sha256": "9e1b0046924db159a40381c03f007d82a6d0aa428a769f0e0c0e6af5580b4853",
+          "localizedDescription": "# v1.27.30+219\n\n# Released: v1.27.30+219\r\n\r\n## \u2728 Features\r\n\r\n- **Linux** \u2014 Download an AppImage for x86_64 or ARM64. AppImageUpdate checks\r\n  this build for stable releases only (#605, #741).\r\n- **Windows** \u2014 Install Table Habit for the current user with the new x64 or\r\n  ARM64 EXE installer. You can use it if MSIX installation fails due to a\r\n  certificate error (#739, #742).\r\n\r\nBefore switching from MSIX or the Microsoft Store, export your habits as a backup.\r\nWith the EXE version, you can cancel scheduled reminders. To dismiss a\r\nnotification that has already appeared, use Windows Notification Center.\r\n\r\n## \ud83c\udf10 Localization\r\n\r\n- Update Simplified Chinese translation, thanks to fengsping's contribution on\r\n  Weblate. The iOS widget now shows four error messages in Simplified Chinese\r\n  (#746).\r\n\r\n[Full Changelog](https://github.com/FriesI23/mhabit/compare/v1.27.27+216...v1.27.30+219)\r\n"
+        },
+        {
           "absoluteVersion": "1.27.27+216",
           "version": "1.27.27",
           "date": "2026-12-14T01:17:22Z",
@@ -517,11 +527,11 @@
         "privacy": []
       },
       "appID": "io.github.friesi23.mhabit",
-      "version": "1.27.27",
-      "size": 17678586,
-      "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.27%2B216/mhabit-unsigned.ipa",
-      "versionDate": "2026-12-14T01:17:22Z",
-      "versionDescription": "# v1.27.27+216\n\n# Released: v1.27.27+216\r\n\r\n## \u2728 Features\r\n\r\n- Choose whether each habit locks its score at 100 or continues scoring after\r\n  reaching 100. **Keep** locks the score by default. **Continue** lets missed\r\n  days lower the score and later check-ins raise it again. Backups and WebDAV\r\n  sync preserve this setting (#734, #736).\r\n\r\n## \ud83d\udc1b Fixes\r\n\r\n- Keep chart scores within the 0\u2013100 range (#733, #736).\r\n\r\n## \ud83c\udf10 Localization\r\n\r\n- Update Welsh translation, thanks to Jon Stevenson's contribution on Weblate.\r\n  Welsh is now available in the app, and the iOS widget translation is complete\r\n  (#726, #730).\r\n- Update Esperanto translation, thanks to Jon Stevenson's contribution on\r\n  Weblate. This includes updates to the app and iOS widget (#726, #730).\r\n- Update Spanish translation, thanks to Jon Stevenson's contribution on\r\n  Weblate. This includes updates to the app and iOS widget (#730).\r\n\r\n## \ud83d\udcdd Documentation\r\n\r\n- Document how to rebuild the font cache if the Flatpak app starts without\r\n  opening a window (#728).\r\n  [Installation guide](https://github.com/FriesI23/mhabit/wiki/Installation#flatpak-starts-but-no-window-appears)\r\n\r\n[Full Changelog](https://github.com/FriesI23/mhabit/compare/v1.27.25+214...v1.27.27+216)\r\n",
+      "version": "1.27.30",
+      "size": 17682136,
+      "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.30%2B219/mhabit-unsigned.ipa",
+      "versionDate": "2026-12-23T00:27:00Z",
+      "versionDescription": "# v1.27.30+219\n\n# Released: v1.27.30+219\r\n\r\n## \u2728 Features\r\n\r\n- **Linux** \u2014 Download an AppImage for x86_64 or ARM64. AppImageUpdate checks\r\n  this build for stable releases only (#605, #741).\r\n- **Windows** \u2014 Install Table Habit for the current user with the new x64 or\r\n  ARM64 EXE installer. You can use it if MSIX installation fails due to a\r\n  certificate error (#739, #742).\r\n\r\nBefore switching from MSIX or the Microsoft Store, export your habits as a backup.\r\nWith the EXE version, you can cancel scheduled reminders. To dismiss a\r\nnotification that has already appeared, use Windows Notification Center.\r\n\r\n## \ud83c\udf10 Localization\r\n\r\n- Update Simplified Chinese translation, thanks to fengsping's contribution on\r\n  Weblate. The iOS widget now shows four error messages in Simplified Chinese\r\n  (#746).\r\n\r\n[Full Changelog](https://github.com/FriesI23/mhabit/compare/v1.27.27+216...v1.27.30+219)\r\n",
       "beta": false
     }
   ],
